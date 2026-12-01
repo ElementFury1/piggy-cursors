@@ -1,0 +1,314 @@
+{
+  "version": 0.5,
+  "date": "2026-12-01",
+  "status": "static file validation passed",
+  "artwork_count": 15,
+  "mapped_role_count": 13,
+  "supplementary_roles": [
+    "alternate",
+    "handwriting"
+  ],
+  "identifier_count": 35,
+  "exported_png_count": 90,
+  "source_preservation": "approved PNG hashes match; padding preserves every source pixel",
+  "runtime_status": "v0.5 not imported or applied; actual state triggering and hotspot feel remain unverified",
+  "sources": {
+    "normal": {
+      "file": "source/normal.png",
+      "sha256": "4cf3f5b13604db192f765a09f4c6205e6c4e721fcc808ce9d3078f0ed91e519d",
+      "size": [
+        1254,
+        1254
+      ],
+      "padding_offset": [
+        0,
+        0
+      ],
+      "hotspot_pixels": [
+        119,
+        244
+      ],
+      "mapped": true
+    },
+    "help": {
+      "file": "source/help.png",
+      "sha256": "dd78d00a36b41ff6d7f6894c17dad2db4ac78c7c3438b785210edec732be7cc0",
+      "size": [
+        1254,
+        1254
+      ],
+      "padding_offset": [
+        0,
+        0
+      ],
+      "hotspot_pixels": [
+        132,
+        198
+      ],
+      "mapped": true
+    },
+    "working": {
+      "file": "source/working.png",
+      "sha256": "01cc0a35d40f05fe17615cb3a79c2379e6392897de42ff92f52c15daae115367",
+      "size": [
+        1254,
+        1254
+      ],
+      "padding_offset": [
+        0,
+        0
+      ],
+      "hotspot_pixels": [
+        102,
+        318
+      ],
+      "mapped": true
+    },
+    "busy": {
+      "file": "source/busy.png",
+      "sha256": "80475951e1393fffab119149011ca502a122fbae9696d3f2d1e25631dcfc04e5",
+      "size": [
+        1254,
+        1254
+      ],
+      "padding_offset": [
+        0,
+        0
+      ],
+      "hotspot_pixels": [
+        627,
+        627
+      ],
+      "mapped": true
+    },
+    "precision": {
+      "file": "source/precision.png",
+      "sha256": "c464c02ed464f1242efcdd9085a1eea18d9e627240905851a464f6fddf25863a",
+      "size": [
+        1407,
+        1118
+      ],
+      "padding_offset": [
+        0,
+        144
+      ],
+      "hotspot_pixels": [
+        408,
+        430
+      ],
+      "mapped": true
+    },
+    "text": {
+      "file": "source/text.png",
+      "sha256": "c17d9b3fe6d7e2e6be6049c8e1efb6e7bc1508da6bcef1d9f72f030665944678",
+      "size": [
+        1254,
+        1254
+      ],
+      "padding_offset": [
+        0,
+        0
+      ],
+      "hotspot_pixels": [
+        397,
+        605
+      ],
+      "mapped": true
+    },
+    "handwriting": {
+      "file": "source/handwriting.png",
+      "sha256": "dede82e04d1003380a0bad9de02361e63e3663615e6d952134d4dee8691f14c2",
+      "size": [
+        1254,
+        1254
+      ],
+      "padding_offset": [
+        0,
+        0
+      ],
+      "hotspot_pixels": [
+        695,
+        984
+      ],
+      "mapped": false
+    },
+    "unavailable": {
+      "file": "source/unavailable.png",
+      "sha256": "888e3bc2be13090a80f43748307edabf2add5e546913725b9cc09dce4f02f860",
+      "size": [
+        1309,
+        1202
+      ],
+      "padding_offset": [
+        0,
+        53
+      ],
+      "hotspot_pixels": [
+        953,
+        766
+      ],
+      "mapped": true
+    },
+    "resize-vertical": {
+      "file": "source/resize-vertical.png",
+      "sha256": "35510cd74331d86657a4762a69f1bc8d721bb85c3b0bd0584bd765f8444cb96e",
+      "size": [
+        1254,
+        1254
+      ],
+      "padding_offset": [
+        0,
+        0
+      ],
+      "hotspot_pixels": [
+        330,
+        624
+      ],
+      "mapped": true
+    },
+    "resize-horizontal": {
+      "file": "source/resize-horizontal.png",
+      "sha256": "411dd53c6afa0ead15281d85484eb989d2e8cc9fbcdd7aa818a2681f9764884b",
+      "size": [
+        1254,
+        1254
+      ],
+      "padding_offset": [
+        0,
+        0
+      ],
+      "hotspot_pixels": [
+        627,
+        792
+      ],
+      "mapped": true
+    },
+    "resize-nwse": {
+      "file": "source/resize-nwse.png",
+      "sha256": "1a20a5961f3219475f934f9b08f17684dcb5fc58f463af4ab10a071601a3b9d4",
+      "size": [
+        1254,
+        1254
+      ],
+      "padding_offset": [
+        0,
+        0
+      ],
+      "hotspot_pixels": [
+        612,
+        657
+      ],
+      "mapped": true
+    },
+    "resize-nesw": {
+      "file": "source/resize-nesw.png",
+      "sha256": "347f199efe46bf4a333af86b23bb5af39c55330151141f36f7ddd3a9eae53f60",
+      "size": [
+        1254,
+        1254
+      ],
+      "padding_offset": [
+        0,
+        0
+      ],
+      "hotspot_pixels": [
+        678,
+        632
+      ],
+      "mapped": true
+    },
+    "move": {
+      "file": "source/move.png",
+      "sha256": "af69b78ac06423efabb0988fe719999ec1e28666b7ed832c77878c85c01d69a4",
+      "size": [
+        1331,
+        1181
+      ],
+      "padding_offset": [
+        0,
+        75
+      ],
+      "hotspot_pixels": [
+        425,
+        580
+      ],
+      "mapped": true
+    },
+    "alternate": {
+      "file": "source/alternate.png",
+      "sha256": "f6385f5e8f056315546657d6702686849b886aeee01906fb208fbe7a3607dd72",
+      "size": [
+        1254,
+        1254
+      ],
+      "padding_offset": [
+        0,
+        0
+      ],
+      "hotspot_pixels": [
+        627,
+        69
+      ],
+      "mapped": false
+    },
+    "link": {
+      "file": "source/link.png",
+      "sha256": "913fef1a181dd75d707e407dd92dbd29f3ff3c76387f5bb812e423a098e71462",
+      "size": [
+        1254,
+        1254
+      ],
+      "padding_offset": [
+        0,
+        0
+      ],
+      "hotspot_pixels": [
+        288,
+        270
+      ],
+      "mapped": true
+    }
+  },
+  "packages": [
+    {
+      "file": "themes/v0.5/piggy-cursors-v0.5-32pt.cape",
+      "sha256": "0ae93f0e6636aae5603a1c833c6b83edf45f796d895c619b695382dd73eca819",
+      "size_points": 32,
+      "mapped_roles": 13,
+      "identifiers": 35,
+      "representations_per_identifier": 2
+    },
+    {
+      "file": "themes/v0.5/piggy-cursors-v0.5-48pt.cape",
+      "sha256": "f64637627d530c44e333a90ab2629e5e77c07da39ed2bb6e7f1de314772e06e8",
+      "size_points": 48,
+      "mapped_roles": 13,
+      "identifiers": 35,
+      "representations_per_identifier": 2
+    },
+    {
+      "file": "themes/v0.5/piggy-cursors-v0.5-64pt.cape",
+      "sha256": "050f4774674c3afa97ec2e2beb17ed8b2735d04297ba4a85cb2138e4f2e5e7b5",
+      "size_points": 64,
+      "mapped_roles": 13,
+      "identifiers": 35,
+      "representations_per_identifier": 2
+    }
+  ],
+  "distribution": {
+    "file": "dist/piggy-cursors-v0.5.zip",
+    "sha256": "55b7a2b3ccaf28fb09ecb898ef5f31fbbbfda985cc1be49ecb1c21b3c44a22a6",
+    "members": [
+      "extras/alternate.png",
+      "extras/handwriting.png",
+      "piggy-cursors-v0.5-32pt.cape",
+      "piggy-cursors-v0.5-48pt.cape",
+      "piggy-cursors-v0.5-64pt.cape",
+      "preview.png",
+      "使用说明.md",
+      "素材来源.md"
+    ],
+    "references_or_drafts_included": false
+  },
+  "cleanup": "only v0.5 themes, final sources and one current preview remain"
+}

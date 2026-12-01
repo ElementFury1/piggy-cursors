@@ -1,0 +1,10 @@
+.DS_Store
+work/
+.venv/
+__pycache__/
+*.pyc
+
+# User-provided third-party references remain local.
+assets/references/*
+!assets/references/README.md
+!assets/references/manifest.json

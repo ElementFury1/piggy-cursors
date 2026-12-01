@@ -1,0 +1,217 @@
+{
+  "name": "Piggy Cursors v0.5",
+  "author": "Piggy Cursors",
+  "version": 0.5,
+  "identifier": "com.elementfury.piggy-cursors.v05",
+  "sizes": [
+    32,
+    48,
+    64
+  ],
+  "default_size": 48,
+  "mapping_source": "https://github.com/sdmj76/Mousecape-swiftUI/blob/Swift_v1.2.0/Mousecape/mousecloak/MCDefs.m",
+  "cursors": {
+    "normal": {
+      "source": "source/normal.png",
+      "hotspot_pixels": [
+        119,
+        244
+      ],
+      "identifiers": [
+        "com.apple.coregraphics.Arrow",
+        "com.apple.coregraphics.ArrowCtx",
+        "com.apple.coregraphics.ArrowS",
+        "com.apple.cursor.24"
+      ],
+      "label": "普通选择",
+      "reference_number": 1
+    },
+    "help": {
+      "hotspot_pixels": [
+        132,
+        198
+      ],
+      "identifiers": [
+        "com.apple.cursor.40"
+      ],
+      "source": "source/help.png",
+      "label": "帮助选择",
+      "reference_number": 2
+    },
+    "working": {
+      "hotspot_pixels": [
+        102,
+        318
+      ],
+      "identifiers": [
+        "com.apple.cursor.4"
+      ],
+      "source": "source/working.png",
+      "label": "后台运行",
+      "reference_number": 3
+    },
+    "busy": {
+      "hotspot_pixels": [
+        627,
+        627
+      ],
+      "identifiers": [
+        "com.apple.coregraphics.Wait"
+      ],
+      "source": "source/busy.png",
+      "label": "忙碌",
+      "reference_number": 4
+    },
+    "precision": {
+      "hotspot_pixels": [
+        408,
+        430
+      ],
+      "identifiers": [
+        "com.apple.cursor.7",
+        "com.apple.cursor.8"
+      ],
+      "source": "source/precision.png",
+      "label": "精确选择",
+      "reference_number": 5
+    },
+    "text": {
+      "source": "source/text.png",
+      "hotspot_pixels": [
+        397,
+        605
+      ],
+      "identifiers": [
+        "com.apple.coregraphics.IBeam",
+        "com.apple.coregraphics.IBeamS",
+        "com.apple.coregraphics.IBeamXOR",
+        "com.apple.cursor.26"
+      ],
+      "label": "文本选择",
+      "reference_number": 6
+    },
+    "handwriting": {
+      "hotspot_pixels": [
+        695,
+        984
+      ],
+      "identifiers": [],
+      "source": "source/handwriting.png",
+      "label": "手写",
+      "reference_number": 7,
+      "mapping_note": "Artwork only: no dedicated identifier in Mousecape-swiftUI v1.2.0 cursorMap; not assigned to unrelated system states"
+    },
+    "unavailable": {
+      "hotspot_pixels": [
+        953,
+        766
+      ],
+      "identifiers": [
+        "com.apple.cursor.3"
+      ],
+      "source": "source/unavailable.png",
+      "label": "不可用",
+      "reference_number": 8
+    },
+    "resize-vertical": {
+      "source": "source/resize-vertical.png",
+      "hotspot_pixels": [
+        330,
+        624
+      ],
+      "identifiers": [
+        "com.apple.cursor.21",
+        "com.apple.cursor.22",
+        "com.apple.cursor.23",
+        "com.apple.cursor.31",
+        "com.apple.cursor.32",
+        "com.apple.cursor.36"
+      ],
+      "label": "垂直调整",
+      "reference_number": 9
+    },
+    "resize-horizontal": {
+      "source": "source/resize-horizontal.png",
+      "hotspot_pixels": [
+        627,
+        792
+      ],
+      "identifiers": [
+        "com.apple.cursor.17",
+        "com.apple.cursor.18",
+        "com.apple.cursor.19",
+        "com.apple.cursor.27",
+        "com.apple.cursor.28",
+        "com.apple.cursor.38"
+      ],
+      "label": "水平调整",
+      "reference_number": 10
+    },
+    "resize-nwse": {
+      "source": "source/resize-nwse.png",
+      "hotspot_pixels": [
+        612,
+        657
+      ],
+      "identifiers": [
+        "com.apple.cursor.33",
+        "com.apple.cursor.34",
+        "com.apple.cursor.35"
+      ],
+      "label": "对角调整 ↖↘",
+      "reference_number": 11
+    },
+    "resize-nesw": {
+      "source": "source/resize-nesw.png",
+      "hotspot_pixels": [
+        678,
+        632
+      ],
+      "identifiers": [
+        "com.apple.cursor.29",
+        "com.apple.cursor.30",
+        "com.apple.cursor.37"
+      ],
+      "label": "对角调整 ↗↙",
+      "reference_number": 12
+    },
+    "move": {
+      "hotspot_pixels": [
+        425,
+        580
+      ],
+      "identifiers": [
+        "com.apple.coregraphics.Move"
+      ],
+      "source": "source/move.png",
+      "label": "移动",
+      "reference_number": 13
+    },
+    "alternate": {
+      "hotspot_pixels": [
+        627,
+        69
+      ],
+      "identifiers": [],
+      "source": "source/alternate.png",
+      "label": "候选选择",
+      "reference_number": 14,
+      "mapping_note": "Artwork only: no dedicated identifier in Mousecape-swiftUI v1.2.0 cursorMap; not assigned to unrelated system states"
+    },
+    "link": {
+      "source": "source/link.png",
+      "hotspot_pixels": [
+        288,
+        270
+      ],
+      "identifiers": [
+        "com.apple.cursor.13",
+        "com.apple.cursor.2"
+      ],
+      "label": "链接选择",
+      "reference_number": 15
+    }
+  },
+  "mapping_blob_sha": "3bdcfecdd1f09ae331b136692c261beec1ab14fa",
+  "release_date": "2026-12-01"
+}

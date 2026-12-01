@@ -1,0 +1,4 @@
+0ae93f0e6636aae5603a1c833c6b83edf45f796d895c619b695382dd73eca819  ../themes/v0.5/piggy-cursors-v0.5-32pt.cape
+f64637627d530c44e333a90ab2629e5e77c07da39ed2bb6e7f1de314772e06e8  ../themes/v0.5/piggy-cursors-v0.5-48pt.cape
+050f4774674c3afa97ec2e2beb17ed8b2735d04297ba4a85cb2138e4f2e5e7b5  ../themes/v0.5/piggy-cursors-v0.5-64pt.cape
+55b7a2b3ccaf28fb09ecb898ef5f31fbbbfda985cc1be49ecb1c21b3c44a22a6  piggy-cursors-v0.5.zip

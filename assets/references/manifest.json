@@ -1,0 +1,267 @@
+{
+  "source": "original-overview.jpg",
+  "source_sha256": "f4315666757fcf5dd4566c1d0ef8a4da227c20e4fd4a803ca81e37036be5fa77",
+  "source_size": [
+    1280,
+    853
+  ],
+  "coordinate_format": "[left, top, right, bottom], right/bottom exclusive",
+  "method": "pixel-preserving crop; no resize, redraw, background removal or enhancement",
+  "references": [
+    {
+      "number": 1,
+      "role": "normal",
+      "title": "正常选择",
+      "file": "01-normal.png",
+      "crop_box": [
+        20,
+        120,
+        258,
+        335
+      ],
+      "size": [
+        238,
+        215
+      ],
+      "reference_notes": "斜身扑抱箭头，右后腿翘起；右前蹄和抬起后蹄外侧各一笔动态弧线。"
+    },
+    {
+      "number": 2,
+      "role": "help",
+      "title": "帮助选择",
+      "file": "02-help.png",
+      "crop_box": [
+        275,
+        110,
+        493,
+        335
+      ],
+      "size": [
+        218,
+        225
+      ],
+      "reference_notes": "小猪坐姿，左上方箭头与问号；保持原图的好奇表情。"
+    },
+    {
+      "number": 3,
+      "role": "working",
+      "title": "后台运行",
+      "file": "03-working.png",
+      "crop_box": [
+        512,
+        128,
+        768,
+        335
+      ],
+      "size": [
+        256,
+        207
+      ],
+      "reference_notes": "小猪向前趴跑，左上箭头、后方圆点等待环和短线。"
+    },
+    {
+      "number": 4,
+      "role": "busy",
+      "title": "忙碌",
+      "file": "04-busy.png",
+      "crop_box": [
+        780,
+        120,
+        995,
+        335
+      ],
+      "size": [
+        215,
+        215
+      ],
+      "reference_notes": "小猪翻转眩晕，旋涡眼，外围分段蓝色圆环与动作短线。"
+    },
+    {
+      "number": 5,
+      "role": "precision",
+      "title": "精确选择",
+      "file": "05-precision.png",
+      "crop_box": [
+        1006,
+        125,
+        1270,
+        335
+      ],
+      "size": [
+        264,
+        210
+      ],
+      "reference_notes": "小猪趴低眯眼，左上方蓝色准星及黄色短笔画。"
+    },
+    {
+      "number": 6,
+      "role": "text",
+      "title": "文本选择",
+      "file": "06-text.png",
+      "crop_box": [
+        32,
+        345,
+        245,
+        552
+      ],
+      "size": [
+        213,
+        207
+      ],
+      "reference_notes": "小猪躲在蓝色 I 形光标右侧，前蹄抱住竖杆。"
+    },
+    {
+      "number": 7,
+      "role": "handwriting",
+      "title": "手写",
+      "file": "07-handwriting.png",
+      "crop_box": [
+        275,
+        350,
+        495,
+        552
+      ],
+      "size": [
+        220,
+        202
+      ],
+      "reference_notes": "小猪抱着蓝色笔书写，保留用力表情、笔尖和下方笔迹。"
+    },
+    {
+      "number": 8,
+      "role": "unavailable",
+      "title": "不可用",
+      "file": "08-unavailable.png",
+      "crop_box": [
+        548,
+        350,
+        768,
+        552
+      ],
+      "size": [
+        220,
+        202
+      ],
+      "reference_notes": "小猪低头、闭眼、出汗，旁边红色禁止标记；仔细检查两只耳朵，不能增加第三片。"
+    },
+    {
+      "number": 9,
+      "role": "resize-vertical",
+      "title": "垂直调整",
+      "file": "09-resize-vertical.png",
+      "crop_box": [
+        798,
+        337,
+        995,
+        552
+      ],
+      "size": [
+        197,
+        215
+      ],
+      "reference_notes": "小猪竖直抱住上下双向箭头，两侧短弧线体现动作。"
+    },
+    {
+      "number": 10,
+      "role": "resize-horizontal",
+      "title": "水平调整",
+      "file": "10-resize-horizontal.png",
+      "crop_box": [
+        1006,
+        350,
+        1270,
+        552
+      ],
+      "size": [
+        264,
+        202
+      ],
+      "reference_notes": "小猪趴在左右双向箭头上睡觉，前蹄搭在箭杆上，上方有小气泡。"
+    },
+    {
+      "number": 11,
+      "role": "resize-nwse",
+      "title": "对角调整 1",
+      "file": "11-resize-nwse.png",
+      "crop_box": [
+        32,
+        564,
+        255,
+        809
+      ],
+      "size": [
+        223,
+        245
+      ],
+      "reference_notes": "左上／右下双向箭头，身体倾斜；保留原图闭眼表情和动作弧线。"
+    },
+    {
+      "number": 12,
+      "role": "resize-nesw",
+      "title": "对角调整 2",
+      "file": "12-resize-nesw.png",
+      "crop_box": [
+        275,
+        564,
+        495,
+        809
+      ],
+      "size": [
+        220,
+        245
+      ],
+      "reference_notes": "右上／左下双向箭头，小猪用力抱住，保留眯眼和蓝色汗滴。"
+    },
+    {
+      "number": 13,
+      "role": "move",
+      "title": "移动",
+      "file": "13-move.png",
+      "crop_box": [
+        512,
+        564,
+        788,
+        809
+      ],
+      "size": [
+        276,
+        245
+      ],
+      "reference_notes": "四向箭头在左、小猪在右；参考原图站姿和两者比例。"
+    },
+    {
+      "number": 14,
+      "role": "alternate",
+      "title": "候选选择",
+      "file": "14-alternate.png",
+      "crop_box": [
+        800,
+        564,
+        997,
+        809
+      ],
+      "size": [
+        197,
+        245
+      ],
+      "reference_notes": "小猪坐姿，上方竖直向上箭头，旁边黄色短笔画。"
+    },
+    {
+      "number": 15,
+      "role": "link",
+      "title": "链接选择",
+      "file": "15-link.png",
+      "crop_box": [
+        1006,
+        580,
+        1270,
+        809
+      ],
+      "size": [
+        264,
+        229
+      ],
+      "reference_notes": "手形在左、小猪在右，保留眨眼／笑眼和指尖旁黄色短笔画。"
+    }
+  ]
+}

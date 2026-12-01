@@ -1,0 +1,1106 @@
+{
+  "version": 0.5,
+  "artwork_count": 15,
+  "mapped_role_count": 13,
+  "identifier_count": 35,
+  "themes": [
+    {
+      "file": "v0.5/piggy-cursors-v0.5-32pt.cape",
+      "size_points": 32,
+      "cursors": {
+        "normal": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            119,
+            244
+          ],
+          "hotspot_points": [
+            3.036682615629984,
+            6.226475279106858
+          ],
+          "representations_px": [
+            32,
+            64
+          ],
+          "mapped": true
+        },
+        "help": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            132,
+            198
+          ],
+          "hotspot_points": [
+            3.3684210526315788,
+            5.052631578947368
+          ],
+          "representations_px": [
+            32,
+            64
+          ],
+          "mapped": true
+        },
+        "working": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            102,
+            318
+          ],
+          "hotspot_points": [
+            2.602870813397129,
+            8.114832535885167
+          ],
+          "representations_px": [
+            32,
+            64
+          ],
+          "mapped": true
+        },
+        "busy": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            627,
+            627
+          ],
+          "hotspot_points": [
+            16.0,
+            16.0
+          ],
+          "representations_px": [
+            32,
+            64
+          ],
+          "mapped": true
+        },
+        "precision": {
+          "source_size": [
+            1407,
+            1118
+          ],
+          "canvas_size": 1407,
+          "padding_offset": [
+            0,
+            144
+          ],
+          "canvas_hotspot": [
+            408,
+            574
+          ],
+          "hotspot_points": [
+            9.279317697228144,
+            13.054726368159203
+          ],
+          "representations_px": [
+            32,
+            64
+          ],
+          "mapped": true
+        },
+        "text": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            397,
+            605
+          ],
+          "hotspot_points": [
+            10.130781499202552,
+            15.43859649122807
+          ],
+          "representations_px": [
+            32,
+            64
+          ],
+          "mapped": true
+        },
+        "handwriting": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            695,
+            984
+          ],
+          "hotspot_points": [
+            17.73524720893142,
+            25.11004784688995
+          ],
+          "representations_px": [
+            32,
+            64
+          ],
+          "mapped": false
+        },
+        "unavailable": {
+          "source_size": [
+            1309,
+            1202
+          ],
+          "canvas_size": 1309,
+          "padding_offset": [
+            0,
+            53
+          ],
+          "canvas_hotspot": [
+            953,
+            819
+          ],
+          "hotspot_points": [
+            23.297173414820474,
+            20.02139037433155
+          ],
+          "representations_px": [
+            32,
+            64
+          ],
+          "mapped": true
+        },
+        "resize-vertical": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            330,
+            624
+          ],
+          "hotspot_points": [
+            8.421052631578947,
+            15.923444976076555
+          ],
+          "representations_px": [
+            32,
+            64
+          ],
+          "mapped": true
+        },
+        "resize-horizontal": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            627,
+            792
+          ],
+          "hotspot_points": [
+            16.0,
+            20.210526315789473
+          ],
+          "representations_px": [
+            32,
+            64
+          ],
+          "mapped": true
+        },
+        "resize-nwse": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            612,
+            657
+          ],
+          "hotspot_points": [
+            15.617224880382775,
+            16.76555023923445
+          ],
+          "representations_px": [
+            32,
+            64
+          ],
+          "mapped": true
+        },
+        "resize-nesw": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            678,
+            632
+          ],
+          "hotspot_points": [
+            17.301435406698566,
+            16.127591706539075
+          ],
+          "representations_px": [
+            32,
+            64
+          ],
+          "mapped": true
+        },
+        "move": {
+          "source_size": [
+            1331,
+            1181
+          ],
+          "canvas_size": 1331,
+          "padding_offset": [
+            0,
+            75
+          ],
+          "canvas_hotspot": [
+            425,
+            655
+          ],
+          "hotspot_points": [
+            10.217881292261458,
+            15.74755822689707
+          ],
+          "representations_px": [
+            32,
+            64
+          ],
+          "mapped": true
+        },
+        "alternate": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            627,
+            69
+          ],
+          "hotspot_points": [
+            16.0,
+            1.7607655502392345
+          ],
+          "representations_px": [
+            32,
+            64
+          ],
+          "mapped": false
+        },
+        "link": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            288,
+            270
+          ],
+          "hotspot_points": [
+            7.349282296650718,
+            6.889952153110048
+          ],
+          "representations_px": [
+            32,
+            64
+          ],
+          "mapped": true
+        }
+      }
+    },
+    {
+      "file": "v0.5/piggy-cursors-v0.5-48pt.cape",
+      "size_points": 48,
+      "cursors": {
+        "normal": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            119,
+            244
+          ],
+          "hotspot_points": [
+            4.555023923444976,
+            9.339712918660288
+          ],
+          "representations_px": [
+            48,
+            96
+          ],
+          "mapped": true
+        },
+        "help": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            132,
+            198
+          ],
+          "hotspot_points": [
+            5.052631578947368,
+            7.578947368421052
+          ],
+          "representations_px": [
+            48,
+            96
+          ],
+          "mapped": true
+        },
+        "working": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            102,
+            318
+          ],
+          "hotspot_points": [
+            3.9043062200956937,
+            12.17224880382775
+          ],
+          "representations_px": [
+            48,
+            96
+          ],
+          "mapped": true
+        },
+        "busy": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            627,
+            627
+          ],
+          "hotspot_points": [
+            24.0,
+            24.0
+          ],
+          "representations_px": [
+            48,
+            96
+          ],
+          "mapped": true
+        },
+        "precision": {
+          "source_size": [
+            1407,
+            1118
+          ],
+          "canvas_size": 1407,
+          "padding_offset": [
+            0,
+            144
+          ],
+          "canvas_hotspot": [
+            408,
+            574
+          ],
+          "hotspot_points": [
+            13.918976545842218,
+            19.582089552238806
+          ],
+          "representations_px": [
+            48,
+            96
+          ],
+          "mapped": true
+        },
+        "text": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            397,
+            605
+          ],
+          "hotspot_points": [
+            15.196172248803828,
+            23.157894736842106
+          ],
+          "representations_px": [
+            48,
+            96
+          ],
+          "mapped": true
+        },
+        "handwriting": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            695,
+            984
+          ],
+          "hotspot_points": [
+            26.60287081339713,
+            37.665071770334926
+          ],
+          "representations_px": [
+            48,
+            96
+          ],
+          "mapped": false
+        },
+        "unavailable": {
+          "source_size": [
+            1309,
+            1202
+          ],
+          "canvas_size": 1309,
+          "padding_offset": [
+            0,
+            53
+          ],
+          "canvas_hotspot": [
+            953,
+            819
+          ],
+          "hotspot_points": [
+            34.94576012223071,
+            30.032085561497325
+          ],
+          "representations_px": [
+            48,
+            96
+          ],
+          "mapped": true
+        },
+        "resize-vertical": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            330,
+            624
+          ],
+          "hotspot_points": [
+            12.631578947368421,
+            23.885167464114833
+          ],
+          "representations_px": [
+            48,
+            96
+          ],
+          "mapped": true
+        },
+        "resize-horizontal": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            627,
+            792
+          ],
+          "hotspot_points": [
+            24.0,
+            30.31578947368421
+          ],
+          "representations_px": [
+            48,
+            96
+          ],
+          "mapped": true
+        },
+        "resize-nwse": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            612,
+            657
+          ],
+          "hotspot_points": [
+            23.425837320574164,
+            25.148325358851675
+          ],
+          "representations_px": [
+            48,
+            96
+          ],
+          "mapped": true
+        },
+        "resize-nesw": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            678,
+            632
+          ],
+          "hotspot_points": [
+            25.952153110047846,
+            24.19138755980861
+          ],
+          "representations_px": [
+            48,
+            96
+          ],
+          "mapped": true
+        },
+        "move": {
+          "source_size": [
+            1331,
+            1181
+          ],
+          "canvas_size": 1331,
+          "padding_offset": [
+            0,
+            75
+          ],
+          "canvas_hotspot": [
+            425,
+            655
+          ],
+          "hotspot_points": [
+            15.326821938392186,
+            23.621337340345605
+          ],
+          "representations_px": [
+            48,
+            96
+          ],
+          "mapped": true
+        },
+        "alternate": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            627,
+            69
+          ],
+          "hotspot_points": [
+            24.0,
+            2.6411483253588517
+          ],
+          "representations_px": [
+            48,
+            96
+          ],
+          "mapped": false
+        },
+        "link": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            288,
+            270
+          ],
+          "hotspot_points": [
+            11.023923444976077,
+            10.334928229665072
+          ],
+          "representations_px": [
+            48,
+            96
+          ],
+          "mapped": true
+        }
+      }
+    },
+    {
+      "file": "v0.5/piggy-cursors-v0.5-64pt.cape",
+      "size_points": 64,
+      "cursors": {
+        "normal": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            119,
+            244
+          ],
+          "hotspot_points": [
+            6.073365231259968,
+            12.452950558213717
+          ],
+          "representations_px": [
+            64,
+            128
+          ],
+          "mapped": true
+        },
+        "help": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            132,
+            198
+          ],
+          "hotspot_points": [
+            6.7368421052631575,
+            10.105263157894736
+          ],
+          "representations_px": [
+            64,
+            128
+          ],
+          "mapped": true
+        },
+        "working": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            102,
+            318
+          ],
+          "hotspot_points": [
+            5.205741626794258,
+            16.229665071770334
+          ],
+          "representations_px": [
+            64,
+            128
+          ],
+          "mapped": true
+        },
+        "busy": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            627,
+            627
+          ],
+          "hotspot_points": [
+            32.0,
+            32.0
+          ],
+          "representations_px": [
+            64,
+            128
+          ],
+          "mapped": true
+        },
+        "precision": {
+          "source_size": [
+            1407,
+            1118
+          ],
+          "canvas_size": 1407,
+          "padding_offset": [
+            0,
+            144
+          ],
+          "canvas_hotspot": [
+            408,
+            574
+          ],
+          "hotspot_points": [
+            18.55863539445629,
+            26.109452736318406
+          ],
+          "representations_px": [
+            64,
+            128
+          ],
+          "mapped": true
+        },
+        "text": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            397,
+            605
+          ],
+          "hotspot_points": [
+            20.261562998405104,
+            30.87719298245614
+          ],
+          "representations_px": [
+            64,
+            128
+          ],
+          "mapped": true
+        },
+        "handwriting": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            695,
+            984
+          ],
+          "hotspot_points": [
+            35.47049441786284,
+            50.2200956937799
+          ],
+          "representations_px": [
+            64,
+            128
+          ],
+          "mapped": false
+        },
+        "unavailable": {
+          "source_size": [
+            1309,
+            1202
+          ],
+          "canvas_size": 1309,
+          "padding_offset": [
+            0,
+            53
+          ],
+          "canvas_hotspot": [
+            953,
+            819
+          ],
+          "hotspot_points": [
+            46.59434682964095,
+            40.0427807486631
+          ],
+          "representations_px": [
+            64,
+            128
+          ],
+          "mapped": true
+        },
+        "resize-vertical": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            330,
+            624
+          ],
+          "hotspot_points": [
+            16.842105263157894,
+            31.84688995215311
+          ],
+          "representations_px": [
+            64,
+            128
+          ],
+          "mapped": true
+        },
+        "resize-horizontal": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            627,
+            792
+          ],
+          "hotspot_points": [
+            32.0,
+            40.421052631578945
+          ],
+          "representations_px": [
+            64,
+            128
+          ],
+          "mapped": true
+        },
+        "resize-nwse": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            612,
+            657
+          ],
+          "hotspot_points": [
+            31.23444976076555,
+            33.5311004784689
+          ],
+          "representations_px": [
+            64,
+            128
+          ],
+          "mapped": true
+        },
+        "resize-nesw": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            678,
+            632
+          ],
+          "hotspot_points": [
+            34.60287081339713,
+            32.25518341307815
+          ],
+          "representations_px": [
+            64,
+            128
+          ],
+          "mapped": true
+        },
+        "move": {
+          "source_size": [
+            1331,
+            1181
+          ],
+          "canvas_size": 1331,
+          "padding_offset": [
+            0,
+            75
+          ],
+          "canvas_hotspot": [
+            425,
+            655
+          ],
+          "hotspot_points": [
+            20.435762584522916,
+            31.49511645379414
+          ],
+          "representations_px": [
+            64,
+            128
+          ],
+          "mapped": true
+        },
+        "alternate": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            627,
+            69
+          ],
+          "hotspot_points": [
+            32.0,
+            3.521531100478469
+          ],
+          "representations_px": [
+            64,
+            128
+          ],
+          "mapped": false
+        },
+        "link": {
+          "source_size": [
+            1254,
+            1254
+          ],
+          "canvas_size": 1254,
+          "padding_offset": [
+            0,
+            0
+          ],
+          "canvas_hotspot": [
+            288,
+            270
+          ],
+          "hotspot_points": [
+            14.698564593301436,
+            13.779904306220097
+          ],
+          "representations_px": [
+            64,
+            128
+          ],
+          "mapped": true
+        }
+      }
+    }
+  ]
+}
